@@ -4,6 +4,22 @@ An **SDN-based dynamic firewall** built on [Ryu](https://ryu-sdn.org/) and [Mini
 
 ---
 
+## Academic Project & Individual Contributions
+
+This collaborative academic project explores network security through software-defined networking (SDN) in a simulated environment.
+
+My contributions included:
+
+- Contributing to firewall logic, network simulation and security event logging.
+- Testing and debugging traffic filtering and logging functionality.
+- Exploring OpenFlow-based access control, rate limiting and automated host blocking.
+
+**Technical skills:** Python, computer networking, SDN, Ryu, Mininet, Open vSwitch and security event analysis.
+
+This repository is a fork of the [original team project](https://github.com/Aurora-Blight/Dynamic-Firewall-with-Security-Event-Logger). Original project history and attribution are preserved.
+
+---
+
 ## Architecture
 
 ```
