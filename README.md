@@ -2,6 +2,8 @@
 
 ![Dynamic Firewall project banner](assets/banner.svg)
 
+![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB) ![Linux](https://img.shields.io/badge/Linux-Testbed-FCC624) ![Ryu](https://img.shields.io/badge/Ryu-SDN-168aad) ![Mininet](https://img.shields.io/badge/Mininet-Simulation-168aad) ![OpenFlow](https://img.shields.io/badge/OpenFlow-1.3-168aad)
+
 An **SDN-based dynamic firewall** built on [Ryu](https://ryu-sdn.org/) and [Mininet](http://mininet.org/). It enforces per-connection TCP policy on an OpenFlow 1.3 switch, rate-limits repeated connection attempts to a restricted port, auto-blocks offending hosts, and ships every security event as a JSON line to a centralised logging server.
 
 ---
