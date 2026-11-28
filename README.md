@@ -1,5 +1,7 @@
 # Dynamic Firewall with Security Event Logger
 
+![Dynamic Firewall project banner](assets/banner.svg)
+
 An **SDN-based dynamic firewall** built on [Ryu](https://ryu-sdn.org/) and [Mininet](http://mininet.org/). It enforces per-connection TCP policy on an OpenFlow 1.3 switch, rate-limits repeated connection attempts to a restricted port, auto-blocks offending hosts, and ships every security event as a JSON line to a centralised logging server.
 
 ---
@@ -21,6 +23,8 @@ This repository is a fork of the [original team project](https://github.com/Auro
 ---
 
 ## Architecture
+
+![SDN firewall system architecture](assets/architecture.svg)
 
 ```
 ┌──────────────────────────────────────┐
